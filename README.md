@@ -68,6 +68,13 @@ To run the unit tests you will have to install [PyTorch](https://pytorch.org/), 
 python -m pytest
 ```
 
+### Projects
+
+- [`projects/numeral_classifier`](projects/numeral_classifier) — recognising Chinese
+  numerals (零一二三四五六七八九十百千万亿) with a plain MLP. A nearest-centroid
+  baseline gets 80%; one network loses to it, five averaged reach 87%. Only the
+  engine above, plain SGD, no CNN.
+
 ### License
 
 MIT
